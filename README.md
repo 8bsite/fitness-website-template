@@ -1,6 +1,6 @@
 # Free HTML fitness website template with scroll animations and no libraries
 
-Fitness website template: a one-page site for a gym, training club or coaching studio, with a test lab, four coaches, a seven day schedule that scrolls sideways, three plans and a booking form. Framed white, navy and pale slides float on a misty blue-grey page. The scroll motion runs on CSS with no JavaScript libraries, in one 27 KB gzipped file that Claude Code, Cursor or Codex can adapt.
+Fitness website template: among the free gym website templates here, a one-page site for a gym, training club or coaching studio, with a test lab, four coaches, a seven day schedule, three plans and a booking form. Framed white, navy and pale slides float on a misty blue-grey page. Scrolling runs on CSS alone, without JavaScript libraries, and the site is one 27 KB gzipped file for Claude Code, Cursor or Codex to rework.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) ![one HTML file: no build](https://img.shields.io/badge/one%20HTML%20file-no%20build-orange) ![dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
 
@@ -27,16 +27,16 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make it the site for <my gym, club or coaching business: sports, address, hours, coaches and qualifications, weekly schedule with times, plans with monthly prices, first test price, how people book>. Replace first the brand name, the three plans, the seven day cards and the four coaches. Keep the section ids, the classes AGENTS.md lists, the gate script in the head and the data-8b-* attributes; motion is CSS scroll-driven animation plus the inline kit, so add no animation library. The collage holds eight tiles; set each --len to its line's new character count. Never invent prices, hours, addresses, qualifications, results or contacts; ask me.
 ```
 
-In a vibe coding session with Claude Code, Cursor or Codex, start with the facts only the club can supply: plan names, monthly prices and pause terms, class times and rooms, coach names and qualifications, address, opening hours and a booking link. The member quotes, race times, lab equipment list and the claim that every coach holds a degree are invented, so the agent should ask for real ones or delete them. Search for the old name in any letter case, because the wordmark is lower case. Drop the ® signs unless the marks are registered. Cursor users can follow [the steps for Plan mode](https://8b.com/templates/for-cursor/) and its prompts.
+When you vibe code this with Claude Code, Cursor or Codex, begin with what only the club knows: plan names, monthly prices and pause terms, class times and rooms, coach names and qualifications, address, opening hours and a booking link. Member quotes, race times, the lab equipment list and the claim that every coach holds a degree are made up, so ask the club for real ones or delete them. The wordmark is lower case, so look for the old name in every letter case. Drop the ® signs unless the marks are registered. Cursor users can follow [the steps for Plan mode](https://8b.com/templates/for-cursor/) and its prompts.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=fitness-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
 ## Sections and motion
 
 - **Navigation**: top bar: wordmark, a short tagline, section links, Book a test button; phone menu overlay.
-- **Faster than your own shadow**: two-screen opening: a navy cover slide with a photo and a three-line stepped headline, then a pale manifesto slide (demo: racket photo, "Only forward®"). Smooth wheel scrolling with a mouse throughout. On load the frame opens and the headline lines slide in. While the cover holds, its lines streak off sideways, the photo zooms and the slide shrinks and darkens; the next heading streaks in.
+- **Faster than your own shadow**: two-screen opening: a navy cover slide with a photo and a three-line stepped headline, then a pale manifesto slide (demo: racket photo, "Only forward®"). With a mouse, the wheel scrolls smoothly down the whole page. On load the frame opens and the headline lines slide in. While the cover holds, its lines streak off sideways, the photo zooms and the slide shrinks and darkens; the next heading streaks in.
 - **Tested Monday. Faster by spring**: how it works: three numbered steps beside a big heading with round photos set into its lines (demo: Test, Train, Transfer). Tied to scroll, three round photos roll into gaps in the heading while the words after the first two photos slide into place.
-- **Breathe. Move. Repeat.**: a three-word line over a collage of tiles, one per activity, plus a link tile (demo: strength, running, cycling, swimming, gait fitting, court sports). Tied to scroll, the tiles start as a tilted pile in the middle and are dealt out to their places.
+- **Breathe. Move. Repeat.**: a three-word line over a collage of tiles, one per activity, plus a link tile (demo: strength, running, cycling, swimming, gait fitting, court sports). Tied to scroll, the discipline tiles begin stacked in a tilted heap mid-page, then get dealt out to where they belong.
 - **Coached by people who still race**: four coach portraits of different heights with names and roles. Two rings draw and turn with scroll, and each portrait settles from a slight zoom.
 - **What the lab sees**: a feature block: text on the left, a round photo ringed by four labelled measures on the right (demo: test lab, VO₂ max, threshold). Tied to scroll, a round lens opens on the lab photo from a small circle and, on wide screens, four measures swing around it.
 - **A week at Arcline**: weekly schedule: seven day cards in a row that runs sideways as you scroll, with a progress line. The stage holds in place while the seven day cards run sideways as you scroll, leaning into faster scrolls, and a progress line fills.
@@ -62,18 +62,18 @@ No agent? Click **[Use this template](https://github.com/new?template_name=fitne
 
 ## Questions
 
-**Does the booking form send anything?**  
-No. It requires a name and a valid email, then shows a thank-you line and clears itself, but nothing leaves the page. Connect Formspree or Netlify Forms, or remove the form and keep the email link. AGENTS.md has the steps. The line promising a coach will call within one working day is invented, so edit it too.
+**Does the booking form send anything, and can members book classes online?**  
+No to both. The form asks for a name and a valid email; after that it displays a thank-you line and resets, yet nothing is sent anywhere, and there is no class booking system. Connect Formspree or Netlify Forms, or link out to a booking tool. AGENTS.md has the steps. The line promising a coach will call within one working day is invented, so edit it too.
 
 **Is this website design for personal trainers or only for gyms?**  
 Both. A solo coach can use it as a personal trainer website template: keep the method, schedule, plans and booking [in the same single scroll](https://8b.com/templates/one-page/), and swap the four coach portraits for one or two, or remove the coaches section with the steps in AGENTS.md. Rename the lab block as an assessment or trial session. The five sports are only demo copy.
 
-**Is the weekly schedule easy to change?**  
-Yes. Each day is a plain list item with a session name, a time and place, a short note and a photo. Add or remove cards and the sideways scroll recalculates its length when the page loads or resizes. Each card holds one session, so a long timetable needs another layout or a link to your booking system.
+**Should a gym website show its prices?**  
+Most visitors compare costs before they call, so the template shows three monthly plans with what each includes. If you prefer to qualify people first, drop the figures and keep the plan buttons, which already lead to the booking form. Either way, use your real terms: the prices, the no joining fee line and the pause rule here are demo copy.
 
 ## Is it the right base?
 
-Choose this base when you sell coached training with a structure: an entry test, a block of weeks, a retest and monthly tiers. A venue selling timed passes and parties fits the [indoor activity venue](https://8b.com/templates/hopla/) template better. This light build keeps the look and scroll behaviour with no animation library and no script from a CDN: 27 KB of gzipped code in one file, against about 72 KB and three extra requests for the GSAP version. The weak spot: each day card holds one session, so a dozen classes a day need another layout or a booking link, and the plan buttons lead to the form, not a checkout.
+Choose this base when you sell coached training with a structure: an entry test, a block of weeks, a retest and monthly tiers. A venue selling timed passes and parties fits the [indoor activity venue](https://8b.com/templates/hopla/) template better. As a gym website template in plain HTML and CSS it holds its look and its scroll behaviour without an animation library or any script from a CDN. The site weighs 27 KB gzipped in a single file, while the GSAP version needs about 72 KB plus three extra requests. The weak spot: each day card holds one session, so a dozen classes a day need another layout or a booking link.
 
 ## Before you publish
 
@@ -82,7 +82,7 @@ Choose this base when you sell coached training with a structure: an entry test,
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 103 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 113+ (it uses color-mix(), container query units, cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout, while any load-in or looping animation still plays; with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 109 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 121+ (it uses color-mix(), container query units, :has(), cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
 A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, Lenis 1.3.27 from jsDelivr, 91 KB; its scroll motion also plays in Firefox. Use one of the two files.
 

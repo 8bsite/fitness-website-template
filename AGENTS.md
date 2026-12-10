@@ -14,15 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:navigation`: `.nav__bar` `.nav__menu` `.menu` `.menu__close`
-  - `section-script:opening`: `.op-s1`
-  - `section-script:contact`: `.ct-form` `.ct-status` `data-ok` `data-error`
-  - `scene-script:disciplines`: `.ds-grid` `.ds-tile`
-  - `scene-script:week`: `.wk-stage` `.wk-view` `.wk-track`
-  - `scene-script:faq`: `.fq-rail` `.fq-ball`
-  - `scene-script:contact`: `.ct-run` `.ct-title`
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Faster than` is 11, `your own` is 8, `shadow` is 6, `Breathe. Move. Repeat.` is 22.
 - The scroll scenes (`scene:<id>` styles and `scene-script:<id>` scripts) read these classes, so keep them: opening `.op-s1` `.op-line` `.op-line--1` `.op-line--2` `.op-line--3` `.op-meta` `.op-photo` `.op-ring` `.op-slide` `.op-dim` `.op-ground` `.op-card` `.op-title2` `.op-orb`; method `.mt-gap` `.mt-chip` `.mt-after` inside the three `span` rows of `#method-title`; disciplines `.ds-grid` `.ds-tile`; lab `.lb-stage` `.lb-lens` `.lb-ring` and the `li` items of `.lb-notes`; week `.wk-stage` `.wk-view` `.wk-track` `.wk-progress`; recovery `.rc-window` `.rc-sun` `.rc-cool` `.rc-sea`; faq `.fq-list` `.fq-rail` `.fq-ball`; contact `.ct-run` `.ct-title` `.ct-line`.
 - The spheres, orbit rings and slide corner marks are CSS and SVG, not images: recolour them through the CSS variables in :root.
@@ -36,7 +28,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - `data-8b-placeholder` (og-image, favicon, phone, email, form, social): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
 - Book a test buttons in the nav, the phone menu and the first screen, and "Book a lab test" in lab: now #contact; owner's target: your booking page, or keep #contact if the form takes bookings.
 - Start Base / Start Build / Start Peak in membership: now #contact; owner's target: the sign-up or checkout URL of each plan.
-- The form in `#contact` (fields `name`, `email`, `sport`, `goal`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `email`, `sport`, `goal`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Arcline (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (25, Unsplash: opening 2, method 3, disciplines 6, coaches 4, lab 1, week 7, stories 1, recovery 1): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
