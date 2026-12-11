@@ -1,0 +1,26 @@
+/* section:coaches: from the HTML version's <style data-8b-part="section:coaches"> block */
+@layer template.sections {
+#coaches .co-slide { width: min(100%, 1120px); padding: var(--space-1); overflow: hidden; }
+#coaches .co-ring { position: absolute; width: min(620px, 70vw); right: -12%; top: -18%; pointer-events: none; }
+#coaches .co-ring circle { fill: none; stroke: var(--color-5); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 0; }
+#coaches .co-head { position: relative; display: grid; grid-template-columns: 1.3fr 1fr; gap: 24px 48px; align-items: end; padding: 18px 0 clamp(36px, 5vw, 72px); }
+#coaches .co-head .m-text-5 { color: var(--color-6); }
+#coaches .co-list { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(12px, 2vw, 28px); align-items: start; }
+#coaches .co-person:nth-child(2) { margin-top: 72px; }
+#coaches .co-person:nth-child(3) { margin-top: 24px; }
+#coaches .co-person:nth-child(4) { margin-top: 112px; }
+#coaches .co-photo { overflow: hidden; aspect-ratio: 3 / 4; background: var(--color-8); }
+#coaches .co-person:nth-child(2) .co-photo { aspect-ratio: 3 / 4.6; }
+#coaches .co-person:nth-child(3) .co-photo { aspect-ratio: 1 / 1.1; }
+#coaches .co-photo img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.05); }
+#coaches .co-person:nth-child(3) .co-photo img { object-position: 50% 12%; }
+#coaches figcaption { display: grid; gap: 4px; padding-top: 12px; }
+#coaches figcaption .m-text-4 { color: var(--color-6); }
+@media (max-width: 860px) {
+  #coaches .co-head { grid-template-columns: 1fr; }
+  #coaches .co-list { grid-template-columns: 1fr 1fr; }
+  #coaches .co-person:nth-child(2) { margin-top: 48px; }
+  #coaches .co-person:nth-child(3) { margin-top: 0; }
+  #coaches .co-person:nth-child(4) { margin-top: 48px; }
+}
+}

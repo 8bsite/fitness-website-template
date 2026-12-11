@@ -1,0 +1,21 @@
+/* scene:recovery: from the HTML version's <style data-8b-part="scene:recovery"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power1-inout: linear(0, 0.0013, 0.005, 0.0112, 0.02, 0.0313, 0.045, 0.0612, 0.08, 0.1013, 0.125, 0.1512, 0.18, 0.2112, 0.245, 0.2813, 0.32, 0.3613, 0.405, 0.4512, 0.5, 0.5487, 0.595, 0.6388, 0.68, 0.7188, 0.755, 0.7887, 0.82, 0.8488, 0.875, 0.8988, 0.92, 0.9387, 0.955, 0.9688, 0.98, 0.9888, 0.995, 0.9988, 1); }
+[data-8b-live] #recovery .rc-window { view-timeline: --recovery-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #recovery .rc-sun, [data-8b-live] #recovery .rc-cool, [data-8b-live] #recovery .rc-sea > img { animation-timeline: --recovery-t1; animation-range: cover 8vh cover 50%; animation-fill-mode: both; }
+[data-8b-live] #recovery .rc-sun { animation-timing-function: var(--ease-power1-inout), cubic-bezier(0.45, 0, 0.55, 1); transform: none; }
+[data-8b-live] #recovery .rc-cool { animation-name: recovery-div-rc-cool-opacity; animation-timing-function: linear; }
+[data-8b-live] #recovery .rc-sea > img { animation-name: recovery-div-rc-sea-img-translate, recovery-div-rc-sea-img-scale; animation-timing-function: linear; transform: none; }
+@keyframes recovery-span-rc-sun-translate-d { 0% { translate: 0px calc(-110% + 110.03px); } 100% { translate: 0px 110.03px; } }
+@keyframes recovery-span-rc-sun-translate-m { 0% { translate: 0px -64%; } 100% { translate: 0px 46%; } }
+@keyframes recovery-span-rc-sun-scale { 0% { scale: 0.8; } 100% { scale: 1; } }
+@keyframes recovery-div-rc-cool-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes recovery-div-rc-sea-img-translate { 0% { translate: 0px -5%; } 100% { translate: 0px 0px; } }
+@keyframes recovery-div-rc-sea-img-scale { 0% { scale: 1.12; } 100% { scale: 1; } }
+@media (min-width: 861px) {
+  [data-8b-live] #recovery .rc-sun { animation-name: recovery-span-rc-sun-translate-d, recovery-span-rc-sun-scale; }
+}
+@media (max-width: 860px) {
+  [data-8b-live] #recovery .rc-sun { animation-name: recovery-span-rc-sun-translate-m, recovery-span-rc-sun-scale; }
+}
+}

@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make it the site for <my gym, club or coaching business: sports, address, hours, coaches and qualifications, weekly schedule with times, plans with monthly prices, first test price, how people book>. Replace first the brand name, the three plans, the seven day cards and the four coaches. Keep the section ids, the classes AGENTS.md lists, the gate script in the head and the data-8b-* attributes; motion is CSS scroll-driven animation plus the inline kit, so add no animation library. The collage holds eight tiles; set each --len to its line's new character count. Never invent prices, hours, addresses, qualifications, results or contacts; ask me.
 ```
 
-When you vibe code this with Claude Code, Cursor or Codex, begin with what only the club knows: plan names, monthly prices and pause terms, class times and rooms, coach names and qualifications, address, opening hours and a booking link. Member quotes, race times, the lab equipment list and the claim that every coach holds a degree are made up, so ask the club for real ones or delete them. The wordmark is lower case, so look for the old name in every letter case. Drop the ® signs unless the marks are registered. Cursor users can follow [the steps for Plan mode](https://8b.com/templates/for-cursor/) and its prompts.
+When you vibe code this with Claude Code, Cursor or Codex, begin with what only the club knows: plan names, monthly prices and pause terms, class times and rooms, coach names and qualifications, address, opening hours and a booking link. Member quotes, race times, the lab equipment list and the claim that every coach holds a degree are made up, so ask the club for real ones or delete them. The wordmark is lower case, so look for the old name in every letter case. Drop the ® signs unless the marks are registered. Cursor users can follow the steps for Plan mode and its prompts in the notes on [Cursor AI website templates](https://8b.com/templates/for-cursor/).
 
 No agent? Click **[Use this template](https://github.com/new?template_name=fitness-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -66,7 +66,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=fitne
 No to both. The form asks for a name and a valid email; after that it displays a thank-you line and resets, yet nothing is sent anywhere, and there is no class booking system. Connect Formspree or Netlify Forms, or link out to a booking tool. AGENTS.md has the steps. The line promising a coach will call within one working day is invented, so edit it too.
 
 **Is this website design for personal trainers or only for gyms?**  
-Both. A solo coach can use it as a personal trainer website template: keep the method, schedule, plans and booking [in the same single scroll](https://8b.com/templates/one-page/), and swap the four coach portraits for one or two, or remove the coaches section with the steps in AGENTS.md. Rename the lab block as an assessment or trial session. The five sports are only demo copy.
+Both. A solo coach can use it as a personal trainer website template: keep the method, schedule, plans and booking together in the same single scroll, as in a [one page HTML template](https://8b.com/templates/one-page/) for a training club, and swap the four coach portraits for one or two, or remove the coaches section with the steps in AGENTS.md. Rename the lab block as an assessment or trial session. The five sports are only demo copy.
 
 **Should a gym website show its prices?**  
 Most visitors compare costs before they call, so the template shows three monthly plans with what each includes. If you prefer to qualify people first, drop the figures and keep the plan buttons, which already lead to the booking form. Either way, use your real terms: the prices, the no joining fee line and the pause rule here are demo copy.
@@ -79,6 +79,15 @@ Choose this base when you sell coached training with a structure: an entry test,
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, email, form, social) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/fitness-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 

@@ -1,0 +1,20 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #ffffff;
+  --color-2: #0b1019;
+  --color-3: #1a2333;
+  --color-4: #dbe4ec;
+  --color-5: #9db1c4;
+  --color-6: #536477;
+  --color-7: #2f54e0;
+  --color-8: #edf2f6;
+  --font-1: "Geist", "Geist Fallback", system-ui, Arial, sans-serif;
+  --radius-1: 999px;
+  --shadow-1: 0 40px 90px -50px color-mix(in srgb, var(--color-3) 60%, transparent);
+  --shadow-2: 0 40px 80px -30px color-mix(in srgb, var(--color-3) 45%, transparent);
+  --space-1: clamp(20px, 3vw, 44px);
+  --space-2: clamp(12px, 3.2vw, 48px);
+  --space-3: clamp(40px, 7vw, 112px);
+}
+}

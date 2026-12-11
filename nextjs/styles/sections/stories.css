@@ -1,0 +1,12 @@
+/* section:stories: from the HTML version's <style data-8b-part="section:stories"> block */
+@layer template.sections {
+#stories .st-slide { width: min(100%, 1040px); padding: var(--space-1); display: grid; gap: clamp(36px, 5vw, 72px); }
+#stories .st-label { padding-top: 6px; color: var(--color-6); }
+#stories .st-chip { display: inline-block; font-size: 1.15em; vertical-align: -.26em; margin-right: .12em; }
+#stories .st-main { display: grid; gap: 20px; max-width: 900px; }
+#stories .st-main figcaption { color: var(--color-6); }
+#stories .st-notes { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 48px; max-width: 760px; margin-left: auto; padding-top: 24px; border-top: 1px solid var(--color-5); }
+#stories .st-notes li { display: grid; gap: 8px; }
+#stories .st-notes .m-text-4 { color: var(--color-6); }
+@media (max-width: 860px) { #stories .st-notes { grid-template-columns: 1fr; } }
+}

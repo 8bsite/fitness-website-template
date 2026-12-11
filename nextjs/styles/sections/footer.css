@@ -1,0 +1,11 @@
+/* section:footer: from the HTML version's <style data-8b-part="section:footer"> block */
+@layer template.sections {
+#footer { padding: var(--space-3) var(--space-2) var(--space-2); }
+#footer .ft-slide { padding: var(--space-1); container-type: inline-size; overflow: hidden; }
+#footer .ft-word { display: block; pointer-events: none; width: max-content; padding: 18px 0 clamp(28px, 4vw, 56px); font-size: calc(97cqw / (var(--len) * .37)); line-height: .8; white-space: nowrap; }
+#footer .ft-cols { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 28px 32px; padding-top: 24px; border-top: 1px solid color-mix(in srgb, var(--color-1) 25%, transparent); }
+#footer .ft-cols .m-text, #footer .ft-cols .m-text-4 { color: var(--color-5); }
+#footer .ft-cols ul { display: grid; gap: 8px; align-content: start; }
+#footer .ft-legal { align-self: end; }
+@media (max-width: 860px) { #footer .ft-cols { grid-template-columns: 1fr 1fr; } #footer .ft-cols > .m-text { grid-column: 1 / -1; } }
+}

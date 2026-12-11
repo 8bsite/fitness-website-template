@@ -1,0 +1,8 @@
+/* scene:week: from the HTML version's <style data-8b-part="scene:week"> block */
+@layer template.scenes {
+[data-8b-live] #week { view-timeline: --week block; }
+[data-8b-live] #week[data-scrubbed] .wk-track { animation-name: week-run; animation-timeline: --week; animation-range: contain 0% contain 100%; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #week[data-scrubbed] .wk-progress span { animation-name: week-fill; animation-timeline: --week; animation-range: contain 0% contain 100%; animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes week-run { 0% { translate: 0px 0px; } 100% { translate: calc(var(--week-distance, 0px) * -1) 0px; } }
+@keyframes week-fill { 0% { scale: 0 1; } 100% { scale: 1 1; } }
+}

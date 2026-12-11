@@ -1,0 +1,7 @@
+/* scene:faq: from the HTML version's <style data-8b-part="scene:faq"> block */
+@layer template.scenes {
+[data-8b-live] #faq .fq-list { view-timeline: --faq-list block; }
+[data-8b-live] #faq { timeline-scope: --faq-list; }
+[data-8b-live] #faq .fq-ball { animation-name: faq-roll; animation-timeline: --faq-list; animation-range: cover 28vh cover calc(100% - 72vh); animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes faq-roll { 0% { translate: 0px 0px; rotate: 0deg; } 100% { translate: 0px var(--faq-travel, 0px); rotate: var(--faq-turn, 0deg); } }
+}

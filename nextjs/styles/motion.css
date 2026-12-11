@@ -1,0 +1,28 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@layer template.scenes {
+[data-8b-live] [data-8b-motion~="rise"][data-8b-items=":scope > li"] > li { animation-name: motion-rise-scope-li-li-translate, motion-rise-scope-li-li-opacity; animation-duration: 0.8s; animation-delay: calc(0s + 0.09s * var(--i)); animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="rise"][data-8b-items=":scope > li"].is-in > li { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="rise"][data-8b-items=":scope > .mb-plan"] > .mb-plan { animation-name: motion-rise-scope-li-li-translate, motion-rise-scope-li-li-opacity; animation-duration: 0.8s; animation-delay: calc(0s + 0.09s * var(--i)); animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="rise"][data-8b-items=":scope > .mb-plan"].is-in > .mb-plan { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="rise"][data-8b-items=":scope > *"] > * { animation-name: motion-rise-scope-li-li-translate, motion-rise-scope-li-li-opacity; animation-duration: 0.8s; animation-delay: calc(0s + 0.09s * var(--i)); animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="rise"][data-8b-items=":scope > *"].is-in > * { animation-play-state: running; }
+[data-8b-live] #coaches .co-slide, [data-8b-live] #membership .mb-slide { overflow-x: clip; overflow-y: clip; }
+[data-8b-live] [data-8b-motion~="orbit"] { view-timeline: --motion-orbit block; view-timeline-inset: 0; animation-name: motion-orbit-rotate; animation-timeline: --motion-orbit; animation-range: cover 0% cover 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] [data-8b-motion~="orbit"] > circle { animation-name: motion-orbit-circle-strokedashoffset; animation-timeline: --motion-orbit; animation-range: cover calc(5% * var(--i)) cover calc(45% + 5% * var(--i)); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; }
+@keyframes motion-rise-scope-li-li-translate { 0% { translate: 0px 32px; } 100% { translate: 0px 0px; } }
+@keyframes motion-rise-scope-li-li-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes motion-orbit-rotate { 0% { rotate: -24deg; } 100% { rotate: 24deg; } }
+@keyframes motion-orbit-circle-strokedashoffset { 0% { stroke-dashoffset: 1px; } 100% { stroke-dashoffset: 0px; } }
+[data-8b-live] [data-8b-motion~="streak"] { --motion-streak-dir: 1; transform-origin: 100% 50%; animation-name: motion-streak, motion-streak-fade; animation-duration: 1s, 0.35s; animation-timing-function: linear(0, 0.15865, 0.29149, 0.40301, 0.49686, 0.57601, 0.64291, 0.69955, 0.74757, 0.78832, 0.82292, 0.85229, 0.87721, 0.89831, 0.91615, 0.93119, 0.94384, 0.95442, 0.96324, 0.97054, 0.97656, 0.98149, 0.98549, 0.98871, 0.99129, 0.99333, 0.99494, 0.99619, 0.99715, 0.99788, 0.99844, 0.99885, 0.99917, 0.9994, 0.99958, 0.99971, 0.9998, 0.99988, 0.99993, 0.99997, 1), linear; animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="streak"][data-from="left"] { --motion-streak-dir: -1; transform-origin: 0% 50%; }
+[data-8b-live] [data-8b-motion~="streak"].is-in { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="focus"] { animation-name: motion-focus; animation-duration: 1.2s; animation-timing-function: linear(0, 0.09631, 0.18549, 0.26791, 0.3439, 0.41382, 0.47799, 0.53675, 0.5904, 0.63925, 0.68359, 0.72372, 0.7599, 0.79241, 0.82149, 0.84741, 0.8704, 0.89069, 0.90849, 0.92403, 0.9375, 0.94909, 0.95899, 0.96737, 0.9744, 0.98022, 0.98499, 0.98884, 0.9919, 0.99428, 0.99609, 0.99744, 0.9984, 0.99906, 0.99949, 0.99976, 0.9999, 0.99997, 0.99999, 1, 1); animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="focus"].is-in { animation-play-state: running; }
+@media (min-width: 1024px) and (hover: hover) {
+  [data-8b-live] [data-8b-motion~="focus"] { animation-name: motion-focus, motion-focus-blur; animation-fill-mode: both, backwards; }
+}
+@keyframes motion-streak { 0% { transform: translateX(calc(var(--motion-streak-dir) * min(22vw, 320px))) skewX(calc(var(--motion-streak-dir) * -20deg)) scaleX(1.15); } 100% { transform: translateX(0px) skewX(0deg) scaleX(1); } }
+@keyframes motion-streak-fade { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes motion-focus { 0% { scale: 1.14; } 100% { scale: 1; } }
+@keyframes motion-focus-blur { 0% { filter: blur(14px); } 100% { filter: blur(0px); } }
+}

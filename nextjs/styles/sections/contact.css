@@ -1,0 +1,19 @@
+/* section:contact: from the HTML version's <style data-8b-part="section:contact"> block */
+@layer template.sections {
+#contact .ct-slide { padding: var(--space-1); }
+#contact .ct-run { position: relative; display: flex; justify-content: flex-end; padding: 18px 0 18px; }
+#contact .ct-title { font-size: clamp(38px, 7.4vw, 112px); white-space: nowrap; }
+#contact .ct-line { position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--color-2); transform-origin: 0 50%; }
+#contact .ct-grid { display: grid; grid-template-columns: 1fr minmax(0, 560px); gap: 40px 64px; padding-top: clamp(32px, 4vw, 56px); }
+#contact .ct-info { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 32px; align-content: start; }
+#contact .ct-info dt { color: var(--color-6); margin-bottom: 6px; }
+#contact .ct-info dd { margin: 0; }
+#contact .ct-form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+#contact .ct-form .ct-wide, #contact .ct-form .ct-send { grid-column: 1 / -1; }
+#contact .ct-send { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
+#contact .ct-status { color: var(--color-6); }
+@media (max-width: 860px) {
+  #contact .ct-title { font-size: 10vw; }
+  #contact .ct-grid, #contact .ct-info, #contact .ct-form { grid-template-columns: 1fr; }
+}
+}

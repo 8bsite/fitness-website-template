@@ -1,0 +1,34 @@
+/* scene:opening: from the HTML version's <style data-8b-part="scene:opening"> block */
+@layer template.scenes {
+[data-8b-live] #opening { view-timeline: --opening block; }
+[data-8b-live] #opening :is(.op-line, .op-meta, .op-photo, .op-slide, .op-dim, .op-ground, .op-card, .op-title2, .op-orb) { animation-timeline: --opening; animation-fill-mode: both; animation-timing-function: linear; }
+[data-8b-live] #opening .op-line { animation-name: opening-line, opening-line-fade; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333), linear; --opening-x: -60vw; --opening-skew: 24deg; transform-origin: 100% 50%; }
+[data-8b-live] #opening .op-line--1 { animation-range: contain 0svh contain 70svh, contain 50svh contain 70svh; }
+[data-8b-live] #opening .op-line--2 { animation-range: contain 3svh contain 69svh, contain 50svh contain 70svh; --opening-x: 55vw; --opening-skew: -24deg; transform-origin: 0% 50%; }
+[data-8b-live] #opening .op-line--3 { animation-range: contain 6svh contain 68svh, contain 50svh contain 70svh; --opening-x: -75vw; }
+[data-8b-live] #opening .op-meta { animation-name: opening-meta; animation-range: contain 0svh contain 35svh; }
+[data-8b-live] #opening .op-photo { animation-name: opening-photo; animation-range: contain 0svh contain 100svh; }
+[data-8b-live] #opening .op-ring { animation-name: op-orbit, opening-ring; animation-duration: 26s, auto; animation-timing-function: linear; animation-iteration-count: infinite, 1; animation-timeline: auto, --opening; animation-range: normal, contain 0svh contain 50svh; animation-fill-mode: none, both; animation-play-state: running; }
+[data-8b-live] #opening .op-s1[data-paused] .op-ring { animation-play-state: paused, running; }
+[data-8b-live] #opening .op-slide { animation-name: opening-slide; animation-range: contain 0svh contain 100svh; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0.3333); }
+[data-8b-live] #opening .op-dim { animation-name: opening-dim; animation-range: contain 0svh contain 100svh; }
+[data-8b-live] #opening .op-ground { animation-name: opening-ground; animation-range: contain 0svh contain 100svh; }
+[data-8b-live] #opening .op-card { animation-name: opening-card; animation-range: contain 0svh contain 100svh; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+[data-8b-live] #opening .op-title2 { animation-name: opening-title2; animation-range: contain 20svh contain 100svh; animation-timing-function: linear(0, 0.15865, 0.29149, 0.40301, 0.49686, 0.57601, 0.64291, 0.69955, 0.74757, 0.78832, 0.82292, 0.85229, 0.87721, 0.89831, 0.91615, 0.93119, 0.94384, 0.95442, 0.96324, 0.97054, 0.97656, 0.98149, 0.98549, 0.98871, 0.99129, 0.99333, 0.99494, 0.99619, 0.99715, 0.99788, 0.99844, 0.99885, 0.99917, 0.9994, 0.99958, 0.99971, 0.9998, 0.99988, 0.99993, 0.99997, 1); transform-origin: 0% 50%; }
+[data-8b-live] #opening .op-orb { animation-name: opening-orb; animation-range: contain 0svh contain 100svh; animation-timing-function: linear(0, 0.09631, 0.18549, 0.26791, 0.3439, 0.41382, 0.47799, 0.53675, 0.5904, 0.63925, 0.68359, 0.72372, 0.7599, 0.79241, 0.82149, 0.84741, 0.8704, 0.89069, 0.90849, 0.92403, 0.9375, 0.94909, 0.95899, 0.96737, 0.9744, 0.98022, 0.98499, 0.98884, 0.9919, 0.99428, 0.99609, 0.99744, 0.9984, 0.99906, 0.99949, 0.99976, 0.9999, 0.99997, 0.99999, 1, 1); }
+@media (min-width: 1024px) and (hover: hover) {
+  [data-8b-live] #opening .op-photo { animation-name: opening-photo, opening-photo-blur; }
+}
+@keyframes opening-line { 0% { transform: translateX(0px) skewX(0deg) scaleX(1); } 100% { transform: translateX(var(--opening-x)) skewX(var(--opening-skew)) scaleX(1.25); } }
+@keyframes opening-line-fade { 0% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes opening-meta { 0% { translate: 0px 0px; opacity: 1; } 100% { translate: 0px -40px; opacity: 0; } }
+@keyframes opening-photo { 0% { translate: 0% 0%; scale: 1; } 100% { translate: -6% 0%; scale: 1.3; } }
+@keyframes opening-photo-blur { 0% { filter: blur(0px); } 100% { filter: blur(10px); } }
+@keyframes opening-ring { 0% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes opening-slide { 0% { translate: 0% 0%; scale: 1; } 100% { translate: 6% -4%; scale: 0.8; } }
+@keyframes opening-dim { 0% { opacity: 0; } 100% { opacity: 0.78; } }
+@keyframes opening-ground { 0% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes opening-card { 0% { translate: 8vw 0px; rotate: 2.5deg; } 100% { translate: 0px 0px; rotate: 0deg; } }
+@keyframes opening-title2 { 0% { transform: translateX(35vw) skewX(-24deg) scaleX(1.3); } 100% { transform: translateX(0px) skewX(0deg) scaleX(1); } }
+@keyframes opening-orb { 0% { translate: 60vw 0px; rotate: 300deg; scale: 0.4; } 100% { translate: 0px 0px; rotate: 0deg; scale: 1; } }
+}

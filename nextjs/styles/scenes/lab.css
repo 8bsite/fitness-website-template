@@ -1,0 +1,28 @@
+/* scene:lab: from the HTML version's <style data-8b-part="scene:lab"> block */
+@property --lab-a { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
+@layer template.scenes {
+[data-8b-live] #lab .lb-stage { view-timeline: --lab-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #lab .lb-lens, [data-8b-live] #lab .lb-lens > img, [data-8b-live] #lab .lb-ring, [data-8b-live] #lab .lb-ring > circle, [data-8b-live] #lab .lb-notes > li { animation-timeline: --lab-t1; animation-fill-mode: both; }
+[data-8b-live] #lab .lb-lens { animation-name: lab-div-lb-lens-clippath; animation-timing-function: cubic-bezier(0.65, 0, 0.35, 1); }
+[data-8b-live] #lab .lb-lens > img { animation-name: lab-div-lb-lens-img-scale; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); transform: none; }
+[data-8b-live] #lab .lb-ring { animation-name: lab-svg-lb-ring-rotate; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); transform: none; }
+[data-8b-live] #lab .lb-ring > circle { animation-name: lab-svg-lb-ring-circle-strokedashoffset; animation-timing-function: linear; }
+[data-8b-live] #lab .lb-notes > li { animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+@keyframes lab-div-lb-lens-clippath { 0% { clip-path: circle(7% at 50% 50%); } 100% { clip-path: circle(50% at 50% 50%); } }
+@keyframes lab-div-lb-lens-img-scale { 0% { scale: 1.5; } 100% { scale: 1; } }
+@keyframes lab-svg-lb-ring-rotate { 0% { rotate: -140deg; } 100% { rotate: 0deg; } }
+@keyframes lab-svg-lb-ring-circle-strokedashoffset { 0% { stroke-dashoffset: 1px; } 99.998% { stroke-dashoffset: 0.0002px; } 100% { stroke-dashoffset: 0px; } }
+@keyframes lab-note-round { 0% { --lab-a: -90deg; } 100% { --lab-a: var(--a); } }
+@keyframes lab-li-lb-note-opacity { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes lab-li-lb-note-translate { 0% { translate: 48px 0px; } 100% { translate: 0px 0px; } }
+@media (min-width: 861px) {
+  [data-8b-live] #lab .lb-lens, [data-8b-live] #lab .lb-lens > img, [data-8b-live] #lab .lb-ring { animation-range: cover 12vh cover calc(46.2963% - 3.7407vh); }
+  [data-8b-live] #lab .lb-ring > circle { animation-range: cover 12vh cover calc(27.7778% + 2.5556vh); }
+  [data-8b-live] #lab .lb-notes > li { animation-range: cover calc(9.2593% + 2.7777% * var(--i) + 8.8519vh - 0.9445vh * var(--i)) cover calc(41.6667% + 2.7777% * var(--i) - 2.1667vh - 0.9444vh * var(--i)); animation-name: lab-note-round, lab-li-lb-note-opacity; transform: rotate(var(--lab-a)) translateX(46cqw) rotate(calc(var(--lab-a) * -1)) translate(-50%, -50%); }
+}
+@media (max-width: 860px) {
+  [data-8b-live] #lab .lb-lens, [data-8b-live] #lab .lb-lens > img, [data-8b-live] #lab .lb-ring { animation-range: cover 12vh cover calc(43.8596% - 2.9123vh); }
+  [data-8b-live] #lab .lb-ring > circle { animation-range: cover 12vh cover calc(26.3158% + 3.0526vh); }
+  [data-8b-live] #lab .lb-notes > li { animation-name: lab-li-lb-note-translate, lab-li-lb-note-opacity; animation-range: cover calc(19.7368% + 3.5088% * var(--i) + 5.2895vh - 1.193vh * var(--i)) cover calc(39.4737% + 3.5088% * var(--i) - 1.4211vh - 1.1929vh * var(--i)); transform: none; }
+}
+}

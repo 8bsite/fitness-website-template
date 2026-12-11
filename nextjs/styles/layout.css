@@ -1,0 +1,5 @@
+/* layout: from the HTML version's <style data-8b-part="layout"> block */
+@layer template.layout {
+main { overflow-x: clip; }
+.l-sec { position: relative; padding-inline: var(--space-2); margin-top: var(--space-3); }
+}

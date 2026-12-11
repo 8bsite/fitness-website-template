@@ -1,0 +1,25 @@
+/* section:membership: from the HTML version's <style data-8b-part="section:membership"> block */
+@layer template.sections {
+#membership .mb-slide { width: min(100%, 1180px); margin-left: auto; padding: var(--space-1); overflow: hidden; }
+#membership .mb-ring { position: absolute; width: min(560px, 80vw); left: -14%; bottom: -30%; pointer-events: none; }
+#membership .mb-ring circle { fill: none; stroke: var(--color-5); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 0; }
+#membership .mb-head { position: relative; display: grid; grid-template-columns: 1fr minmax(0, 440px); gap: 20px 48px; align-items: end; padding: 18px 0 clamp(32px, 4vw, 56px); }
+#membership .mb-head .m-text-5 { color: var(--color-6); }
+#membership .mb-plans { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--color-5); }
+#membership .mb-plan { display: flex; flex-direction: column; gap: 18px; padding: 24px; background: var(--color-1); }
+#membership .mb-plan + .mb-plan { border-left: 1px solid var(--color-5); }
+#membership .mb-plan--featured { background: var(--color-3); color: var(--color-1); border-left-color: var(--color-3); }
+#membership .mb-plan--featured :focus-visible { outline-color: var(--color-1); }
+#membership .mb-price { display: flex; align-items: baseline; gap: 8px; }
+#membership .mb-price .m-text-3 { font-size: clamp(36px, 3.6vw, 52px); line-height: 1; }
+#membership .mb-for { color: var(--color-6); }
+#membership .mb-plan--featured .mb-for { color: var(--color-5); }
+#membership .mb-inc { display: grid; margin-bottom: auto; }
+#membership .mb-inc li { padding: 10px 0; border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent); font-size: 15px; }
+#membership .mb-plan .m-btn, #membership .mb-plan .m-btn-2 { align-self: flex-start; }
+@media (max-width: 860px) {
+  #membership .mb-head { grid-template-columns: 1fr; }
+  #membership .mb-plans { grid-template-columns: 1fr; }
+  #membership .mb-plan + .mb-plan { border-left: 0; border-top: 1px solid var(--color-5); }
+}
+}
