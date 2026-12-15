@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `layout`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Faster than` is 11, `your own` is 8, `shadow` is 6, `Breathe. Move. Repeat.` is 22.
 - The scroll scenes (`scene:<id>` styles and `scene-script:<id>` scripts) read these classes, so keep them: opening `.op-s1` `.op-line` `.op-line--1` `.op-line--2` `.op-line--3` `.op-meta` `.op-photo` `.op-ring` `.op-slide` `.op-dim` `.op-ground` `.op-card` `.op-title2` `.op-orb`; method `.mt-gap` `.mt-chip` `.mt-after` inside the three `span` rows of `#method-title`; disciplines `.ds-grid` `.ds-tile`; lab `.lb-stage` `.lb-lens` `.lb-ring` and the `li` items of `.lb-notes`; week `.wk-stage` `.wk-view` `.wk-track` `.wk-progress`; recovery `.rc-window` `.rc-sun` `.rc-cool` `.rc-sea`; faq `.fq-list` `.fq-rail` `.fq-ball`; contact `.ct-run` `.ct-title` `.ct-line`.
 - The spheres, orbit rings and slide corner marks are CSS and SVG, not images: recolour them through the CSS variables in :root.
@@ -49,9 +49,9 @@ All demo text, never to be invented:
 
 ## Known limits
 - Without JavaScript the phone menu button cannot open the overlay. On phones the footer links only Method, Lab, Week and Membership, and the first screen links Contact, Membership and Method; Sports and FAQ have no other link.
-- Without scroll-driven animation support (Firefox today) or with reduced motion on, the page shows its finished layout: the tiles in their collage, the lens open with the four measures in place, and the week as a row that scrolls sideways by hand.
+- Without scroll-driven animation support (older browsers) or with reduced motion on, the page shows its finished layout: the tiles in their collage, the lens open with the four measures in place, and the week as a row that scrolls sideways by hand.
 - The method heading moves exactly three rows through CSS :nth-of-type rules, and the slide of the words after the first two photo chips is a fixed share of those words' widths: after new words the motion starts from a slightly different place, and a fourth row would stay still unless the rules get a fourth entry.
 - On phones the last tiles of the disciplines deck travel to places below the screen, so part of their path is out of view.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Arcline left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Arcline left only in class names.
