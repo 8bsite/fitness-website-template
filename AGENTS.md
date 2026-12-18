@@ -22,7 +22,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - The wordmark is written in lower case ("arcline") in the nav and the footer: a case-sensitive search for "Arcline" misses it.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #ffffff (white slides), `--color-2` #0b1019 (text and dark buttons), `--color-3` #1a2333 (navy slides), `--color-4` #dbe4ec (misty page background), `--color-5` #9db1c4 (blue-grey mist, rules, rings), `--color-6` #536477 (slate secondary text), `--color-7` #2f54e0 (cobalt blue for keyboard focus rings (white on navy slides) and focused form fields), `--color-8` #edf2f6 (pale panels and fields); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, phone, email, form, social): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
